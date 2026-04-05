@@ -3,30 +3,30 @@ import { Link } from "react-router-dom";
 
 function Nav() {
   return (
-    <div className="className="my-5 mx-5 d-flex align-items-center justify-content-between>
-      <ul className="nav justify-content-end">
-     
-      <li className="nav-item">
-          <Link className="nav-link text-dark fs-4" to="/home">
-            Home
-          </Link>
-        </li>
-
+    <div>
+    <nav className="navbar navbar-expand-lg bg-body-tertiary">
+  <div className="container-fluid">
+    <h3 className="" >On Presence</h3>
+    <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span className="navbar-toggler-icon"></span>
+    </button>
+    <div className="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul className="navbar-nav">
         <li className="nav-item">
-          <Link className="nav-link text-dark fs-4" to="/about">
-            About
-          </Link>
+          <Link className="nav-link text-dark fs-4" aria-current="page" to="/home">Home</Link>
         </li>
-       
+        <li className="nav-item justify-content-end">
+          <Link className="nav-link text-dark fs-4" to="/about">About</Link>
+        </li>
         <li className="nav-item">
-          <Link className="nav-link text-dark fs-4" to="/articles">
-            Blog
-          </Link>
+          <Link className="nav-link text-dark fs-4" to="/articles">Blog</Link>
         </li>
       </ul>
-      <h1 className=" mx-5 py-2">On Presence</h1>
-      
     </div>
+  </div>
+</nav>
+</div>
+   
   );
 }
 export default Nav;

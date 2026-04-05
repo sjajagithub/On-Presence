@@ -12,12 +12,12 @@ function App() {
     <>
       <Nav />
       <Routes>
+      <Route path="/" element={<Navigate to="/home" />} />
   <Route path="/home" element={<Home />} />
   <Route path="/articles" element={<Articles />} />
   <Route path="/gesture" element={<Gesture />} />
   <Route path="/performance" element={<Performance />} />
   <Route path="/about" element={<About />} />
-  <Route path="/" element={<Navigate to="/home" />} />
 </Routes>
       <Footer />
     </>

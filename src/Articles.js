@@ -5,7 +5,7 @@ import earing from './earing.jpg'
 function Articles() {
   return (
     <div>
-    <h2 className='mx-5'>Recent posts</h2>
+    <h2 className="my-5 text-center">Recent posts</h2>
     <div className="row mx-5 my-5"> 
             <div className="col-md-6">
              <div className="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"> 

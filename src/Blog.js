@@ -5,7 +5,7 @@ function Blog() {
     return (
         <div>
         <section id="Blog">
-            <h2 className='mx-5'>Recent Posts</h2>
+            <h2 className="text-center">Recent Posts</h2>
             <div className="row mx-5 my-5"> 
             <div className="col-md-6">
              <div className="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"> 
